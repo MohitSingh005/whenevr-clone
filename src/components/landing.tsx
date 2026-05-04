@@ -345,10 +345,10 @@ export function Landing() {
             , the website builder loved by startups, designers and agencies.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-muted">
-            <Link href="#" className="transition-colors hover:text-text">
+            <Link href="/privacy-policy" className="transition-colors hover:text-text">
               Privacy Policy
             </Link>
-            <Link href="#" className="transition-colors hover:text-text">
+            <Link href="/terms-of-service" className="transition-colors hover:text-text">
               Terms of Service
             </Link>
             <span className="text-text/40">·</span>
